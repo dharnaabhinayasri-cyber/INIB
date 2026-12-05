@@ -1,0 +1,50 @@
+## Customer Segmentation Using K-Means Clustering:
+
+# Project Overview
+This project focuses on customer segmentation using K-Means Clustering, an unsupervised machine learning algorithm. It identifies customer groups based on purchasing behaviour, income, spending score, membership duration, and purchase frequency to support data-driven marketing strategies.
+
+# Technologies Used
+1. Python
+2. Pandas
+3. Scikit-learn
+4. Matplotlib
+5. Power BI
+
+# Project Workflow
+1. Data Cleaning and Preprocessing
+2. Exploratory Data Analysis (EDA)
+3. Outlier Detection and Feature Scaling
+4. Optimal Cluster Selection using Elbow Method
+5. Customer Segmentation using K-Means
+6. Cluster Visualization using PCA
+7. Customer Profiling and Business Insights
+8. Power BI Dashboard Development
+
+# Key Results
+1. Total Customers: 1,000
+2. Selected Features: 5
+3. Optimal Clusters: 5
+4. Silhouette Score: 0.1583
+5. PCA Explained Variance: 42.76%
+
+# Customer Segments
+1. Loyal Budget Regulars
+2. Lower-Income High-Ticket Shoppers
+3. Affluent Low-Spending Customers
+4. High-Spending-Score Customers
+5. Loyal Premium Active Customers
+
+# Business Impact
+The segmentation helps identify different customer purchasing patterns and supports targeted marketing, personalized promotions, customer retention, and loyalty strategies.
+
+Dataset
+Source: [Customer Segmentation Data for Marketing Analysis – Kaggle](https://www.kaggle.com/datasets/fahmidachowdhury/customer-segmentation-data-for-marketing-analysis)
+
+## Author
+Dharna Abhinayasri
+
+Data Analytics Intern | InternInfoByte
+
+---
+
+⭐ This project demonstrates the application of machine learning and data analytics to understand customer behaviour and support business decision-making.
